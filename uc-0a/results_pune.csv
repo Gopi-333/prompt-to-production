@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,Classified as Pothole because description mentions 'pothole'.,
+PM-202402,Pothole,Urgent,Classified as Pothole because description mentions 'pothole' and marked Urgent due to 'child'.,
+PM-202406,Flooding,Standard,Classified as Flooding because description mentions 'flood'.,
+PM-202408,Flooding,Standard,Classified as Flooding because description mentions 'flood'.,
+PM-202410,Streetlight,Standard,Classified as Streetlight because description mentions 'light'.,
+PM-202411,Streetlight,Urgent,Classified as Streetlight because description mentions 'light' and marked Urgent due to 'hazard'.,
+PM-202413,Flooding,Standard,Classified as Flooding because description mentions 'overflow'.,
+PM-202418,Other,Standard,The description does not match any predefined categories.,NEEDS_REVIEW
+PM-202419,Road Damage,Standard,Classified as Road Damage because description mentions 'road'.,
+PM-202420,Pothole,Urgent,Classified as Pothole because description mentions 'hole' and marked Urgent due to 'injury'.,
+PM-202427,Flooding,Standard,Classified as Flooding because description mentions 'flood'.,
+PM-202428,Other,Standard,The description does not match any predefined categories.,NEEDS_REVIEW
+PM-202430,Streetlight,Standard,Classified as Streetlight because description mentions 'light'.,
+PM-202433,Waste,Standard,Classified as Waste because description mentions 'waste'.,
+PM-202446,Other,Urgent,The description does not match any predefined categories.,NEEDS_REVIEW
